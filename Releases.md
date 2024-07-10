@@ -24,7 +24,11 @@ Grouped releases:
 - Good docker and container support.
 - Better documentation, including tutorials on https://torrust.com/blog.
 - Migration to Nuxt.
-- Light/Dark themes.
+- A new responsive template with light/dark themes.
+- Image proxy to increase user's privacy.
+- Improve security: sanitize user input.
+- Improve error handling.
+- Improve usability: pagination, canonical InfoHash groups. 
 
 - New Torrust website: https://torrust.com.
 - Live demo URLs are:
